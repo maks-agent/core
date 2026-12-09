@@ -1,0 +1,7 @@
+[package]
+name = "redteam-rfc003"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Executable red-team model of the RFC-003 (PR #35) HTLC_OR_MULTISIG spend template as literally specified"
